@@ -1053,8 +1053,9 @@
             }
         };
 
+        // ALDAA GARSAN HESEG ENEND BAISAN (ZASLAA)
         function escapeHTML(str) { 
-            return str.replace(/[&<>'"]/g, t => ({ '&': '&', '<': '<', '>': '>', "'": ''', '"': '"' }[t] || t)); 
+            return str.replace(/[&<>'"]/g, t => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[t] || t)); 
         }
 
         let canvas, ctx, stars = [];
